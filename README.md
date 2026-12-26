@@ -70,7 +70,7 @@ class Dibyendu extends Coder {
     }
 }
 ```
-![GitHub Streak](https://streak-stats.demolab.com?user=dsaha1656&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&exclude_days=Sat%2CSun)
+![GitHub Streak](https://streak-stats.demolab.com/?user=dsaha1656&theme=dark&hide_border=true&date_format=M%20j[,%20Y]&exclude_days=Sat,Sun)
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dsaha1656&theme=apprentice)
 
